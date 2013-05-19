@@ -1,0 +1,1 @@
+NEW: text results – text statistics – 10 most used words (excluding function words)
