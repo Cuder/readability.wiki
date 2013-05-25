@@ -3,3 +3,4 @@ NEW: redirect to the general error page for IE and browsers without JS.<br>
 FIXED: "--" was considered to be a word.<br>
 FIXED: "plaque" was a word with three syllables.<br>
 FIXED: Incorrect syllable counting in words ending in -que.<br>
+FIXED: Button style in Opera has been fixed (removed black border on textarea focus).<br>
