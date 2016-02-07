@@ -8,3 +8,5 @@ FIXED: "--" was considered to be a word.<br>
 FIXED: Syllables in the word "plaque" were miscounted.<br>
 FIXED: Incorrect syllable counting in words ending in -que.<br>
 FIXED: Button style in Opera has been fixed (removed black border on textarea focus).<br>
+
+Download: [v.1.0.1b](https://github.com/Cuder/readability/releases/tag/v.1.0.1b)
